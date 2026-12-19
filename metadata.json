@@ -1,0 +1,6 @@
+{
+  "name": "iDroid",
+  "description": "واجهة أندرويد بنمط آيفون مع الجزيرة التفاعلية ومركز التحكم وشاشة القفل",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
